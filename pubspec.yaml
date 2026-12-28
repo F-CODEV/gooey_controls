@@ -1,0 +1,35 @@
+name: gooey_controls
+description: >-
+  Liquid segmented control, switch and chips: the selection stretches, drips and
+  merges. Draggable, accessible, themable, no dependencies.
+version: 0.1.0
+repository: https://github.com/F-CODEV/gooey_controls
+issue_tracker: https://github.com/F-CODEV/gooey_controls/issues
+
+topics:
+  - segmented-control
+  - switch
+  - chips
+  - animation
+  - gooey
+
+screenshots:
+  - description: The segmented indicator and the switch thumb, mid-travel.
+    path: doc/segmented_switch.png
+  - description: Selected chips merging into one shape.
+    path: doc/chips.png
+  - description: A preferences screen built with the three controls.
+    path: doc/preferences.png
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
